@@ -1,6 +1,6 @@
 # ‍ Student Portfolio
 
-![My Profile Photo](https://www.pexels.com/search/profile%20picture/.jpg)
+![My Profile Photo](https://file-examples.com/storage/fee68a14c56b07fb29b8044/2017/10/file_example_JPG_100kB.jpg)
 
 # Nandini Gupta
 
